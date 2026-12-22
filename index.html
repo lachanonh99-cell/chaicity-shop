@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0d0d0f"><title>ChaiCity Shop</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0d0d0f;--panel:#16161a;--panel2:#202025;--red:#e11d48;--red2:#dc2626;--white:#fff;--muted:#a1a1aa;--line:#34343c;--green:#22c55e}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--white);font-family:"Noto Sans Thai",sans-serif;padding-bottom:86px}button,input,select,textarea{font:inherit}button{cursor:pointer;border:0}a{color:inherit}.hidden{display:none!important}.top{position:sticky;top:0;z-index:10;background:#101014ed;border-bottom:2px solid var(--red);backdrop-filter:blur(12px)}.head{max-width:1100px;margin:auto;display:flex;align-items:center;gap:6px;padding:7px 9px}.head .btn{padding:7px 9px;font-size:11px}.head .brand b{font-size:14px}.head .brand small{font-size:9px}.wallet-mini{font-size:10px;white-space:nowrap;background:#202025;border:1px solid #444;border-radius:8px;padding:6px 7px;color:#ff657d}.logo{width:44px;height:44px;border:2px solid var(--red);border-radius:13px;display:grid;place-items:center;font-size:22px;color:#ff425f;font-weight:900;box-shadow:0 0 16px #e11d4833}.brand{flex:1;min-width:0}.brand b{font-size:17px}.brand small{display:block;color:var(--muted);font-size:11px}.btn{padding:10px 15px;border-radius:11px;background:var(--red);color:white;font-weight:700;box-shadow:0 5px 18px #e11d4828;transition:.18s}.btn:active{transform:scale(.96)}.btn.outline{background:transparent;border:1px solid #666;box-shadow:none}.btn.dark{background:var(--panel2);box-shadow:none}.btn.green{background:#16a34a}.btn.blue{background:#1877f2}.wrap{max-width:1100px;margin:auto;padding:17px 14px}.hero{background:linear-gradient(115deg,#b90e2c,#f01e39);border-radius:17px;padding:27px 18px;text-align:center;box-shadow:0 10px 30px #e11d4822;animation:rise .5s}.hero h1{font-size:29px;margin:0 0 5px}.hero p{margin:4px 0;color:#ffe5e9}.section-title{font-size:20px;font-weight:800;margin:23px 0 12px}.card{background:var(--panel);border:1px solid var(--line);border-radius:15px;overflow:hidden}.feature{display:flex;gap:12px;padding:12px;border-color:#8d263d;align-items:center}.feature img{width:40%;height:105px;object-fit:cover;border-radius:10px}.feature h3{margin:0 0 8px}.chips{display:flex;gap:8px;overflow:auto;padding:3px 0 10px;scrollbar-width:none}.chip{white-space:nowrap;background:#202025;border:1px solid #41414a;color:#ddd;border-radius:30px;padding:8px 14px}.chip.active{background:var(--red);border-color:var(--red)}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.product{position:relative;padding:8px;border-color:#803047;animation:rise .35s}.product img{width:100%;aspect-ratio:1.15;object-fit:cover;border-radius:10px;background:#292930}.tag{position:absolute;top:12px;right:12px;background:#ef4444;border-radius:7px;padding:3px 8px;font-size:11px;font-weight:800}.pid{position:absolute;top:0;left:32%;background:var(--red);padding:3px 13px;border-radius:0 0 10px 10px;font-size:11px;font-weight:800}.price{color:#ff405b;font-weight:800;font-size:21px;text-align:center;margin:7px}.product h3{font-size:14px;margin:8px 2px 2px}.muted{color:var(--muted)}.product .btn{width:100%;padding:9px}.bottom{position:fixed;z-index:12;bottom:0;left:0;right:0;background:#111115f5;border-top:1px solid #3c3c44;display:flex;justify-content:space-around;padding:8px 3px calc(8px + env(safe-area-inset-bottom));backdrop-filter:blur(12px)}.nav{background:none;color:#999;display:grid;justify-items:center;gap:2px;font-size:10px;min-width:18%}.nav span{font-size:21px}.nav.active{color:#ff304f}.page{display:none}.page.active{display:block;animation:fade .22s}.formbox{max-width:650px;margin:22px auto;padding:20px;border:1px solid #a32a47;border-radius:17px;background:#17171c;box-shadow:0 10px 30px #e11d4815}.formbox h2{text-align:center}.field{margin:12px 0}.field label{display:block;font-weight:700;font-size:13px;margin-bottom:6px}.field input,.field select,.field textarea,.search{width:100%;background:#101014;border:1px solid #8d3449;color:white;padding:12px;border-radius:10px;outline:none}.field input:focus,.field select:focus,.field textarea:focus{border-color:#ff3557;box-shadow:0 0 0 2px #e11d4822}.row{display:flex;gap:10px}.row>*{flex:1;min-width:0}.notice{padding:12px;border:1px solid #3d3d46;border-left:3px solid var(--red);background:#19191f;border-radius:10px;margin:12px 0;font-size:13px}.package{padding:12px;text-align:center;border:1px solid #41414a;background:#1b1b20;border-radius:12px}.package.selected{border:2px solid var(--red);background:#35151f}.package b{display:block;color:#ff4a65}.package small{color:var(--muted)}.package-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:9px}.detail-img{width:100%;border-radius:13px;aspect-ratio:4/3;object-fit:cover}.thumbs{display:flex;gap:8px;overflow:auto;margin:8px 0}.thumbs img{width:68px;height:55px;object-fit:cover;border:2px solid transparent;border-radius:8px}.thumbs img.sel{border-color:var(--red)}.price-big{font-size:30px;color:#ff405b;font-weight:900}.bottom-gap{height:10px}.modal{position:fixed;inset:0;background:#000b;z-index:30;display:grid;place-items:center;padding:16px}.modalbox{width:min(100%,520px);max-height:85vh;overflow:auto;background:#19191f;border:1px solid #a32a47;border-radius:16px;padding:18px;animation:rise .2s}.toast{position:fixed;z-index:50;bottom:95px;left:50%;transform:translateX(-50%);background:#292930;border:1px solid #555;padding:10px 16px;border-radius:30px;box-shadow:0 5px 25px #0008;white-space:nowrap}.tabs{display:flex;gap:8px;overflow:auto;margin:12px 0}.tabs button{white-space:nowrap}.listrow{padding:13px;border-bottom:1px solid #333;display:flex;justify-content:space-between;gap:10px;align-items:center}.green-text{color:#4ade80}.red-text{color:#fb7185}.auth-screen{min-height:100vh;display:grid;place-items:center;padding:18px;background:radial-gradient(ellipse at top,#42101e 0,#0d0d0f 55%)}.auth-card{width:min(100%,480px);padding:23px;border:1px solid #a32a47;border-radius:20px;background:#17171c;box-shadow:0 15px 50px #e11d4820}.auth-logo{text-align:center;font-size:25px;font-weight:900}.auth-logo span{color:#ff3455}.auth-sub{text-align:center;color:var(--muted);font-size:13px}.link{color:#ff526d;background:none;padding:5px}.footer{text-align:center;color:#777;font-size:11px;padding:25px}.badge{font-size:11px;background:#3b2028;color:#ff8094;padding:3px 8px;border-radius:20px}.adminbar{border:1px dashed #777;padding:12px;border-radius:12px;margin:12px 0}@keyframes fade{from{opacity:0}to{opacity:1}}@keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}@media(min-width:700px){.grid{grid-template-columns:repeat(3,1fr)}.wrap{padding:24px}.hero{padding:42px}.hero h1{font-size:38px}.bottom{max-width:700px;margin:auto;border-radius:18px 18px 0 0}.package-grid{grid-template-columns:repeat(4,1fr)}}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+/* Lao top-up checkout */
+#topup .topup-banner{width:100%;max-height:190px;object-fit:cover;display:block}
+#topup .topup-shell{background:#fff;color:#24242a;border:1px solid #e9a1ad;border-radius:15px;padding:12px;margin:12px 0;box-shadow:0 5px 18px #e11d4812}
+#topup .topup-shell h3{font-size:15px;margin:0 0 10px;color:#222}
+#topup .stepno{display:inline-grid;place-items:center;width:25px;height:25px;border-radius:50%;background:#e11d48;color:#fff;margin-right:7px;font-weight:800}
+#topup .topup-shell .field{margin:8px 0}
+#topup .topup-shell .field label{color:#333}
+#topup .topup-shell input{background:#fff;color:#222;border:1px solid #d88b99;border-radius:24px;padding:11px}
+#topup .topup-shell .package-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}
+#topup .topup-shell .package{background:#fff;color:#333;border:1px solid #ddd;border-radius:10px;padding:9px 5px;min-height:108px;font-size:11px}
+#topup .topup-shell .package.selected{border:2px solid #e11d48;background:#fff5f6;box-shadow:0 0 0 2px #e11d4815}
+#topup .diamond-icon{display:block;font-size:27px;line-height:1.25}
+#topup .topup-shell .package b{color:#15956a;font-size:12px}
+#topup .topup-shell .package small{display:block;color:#777;font-size:10px}
+#topup .kip-price{display:block;background:#e11d48;color:#fff;border-radius:20px;padding:4px 5px;margin-top:6px;font-weight:800;font-size:11px}
+#topup .pay-choice{display:flex;align-items:center;gap:12px;border:2px solid #22a06b;border-radius:12px;background:#fff;padding:12px;color:#222;width:100%;text-align:left}
+#topup .pay-logo{width:46px;height:46px;border-radius:50%;background:#b5122a;color:#fff;display:grid;place-items:center;font-weight:900;font-size:12px}
+#topup .topup-submit{width:100%;background:#e11d2f;color:#fff;border-radius:10px;padding:13px;font-weight:800}
+#topup .topup-note{color:#555;font-size:12px}
+@media(min-width:600px){#topup .topup-shell .package-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+
+.page{animation:ccPageIn .24s ease both}
+.card,.package,.btn,.chip{transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease}
+.card:active,.package:active,.btn:active,.chip:active{transform:scale(.985)}
+@keyframes ccPageIn{from{opacity:.55;transform:translateY(7px)}to{opacity:1;transform:translateY(0)}}
+.product{animation:ccPageIn .28s ease both}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+</style></head>
+<body>
+<div id="auth" class="auth-screen">
+ <div class="auth-card">
+  <div class="auth-logo">♛ <span>ChaiCity</span> Shop</div><p class="auth-sub">ซื้อขายไอดีเกมและเติมเกมออนไลน์</p>
+  <div class="tabs"><button class="btn" id="tabReg" onclick="authMode('register')">สมัครสมาชิก</button><button class="btn dark" id="tabLogin" onclick="authMode('login')">เข้าสู่ระบบ</button></div>
+  <div id="registerFields">
+   <div class="field"><label>ชื่อผู้ใช้งาน (Username)</label><input id="regUser" placeholder="ตั้งชื่อผู้ใช้"></div>
+   <div class="field"><label>เบอร์โทรศัพท์</label><input id="regPhone" placeholder="020xxxxxxxx" inputmode="tel"></div>
+   <div class="field"><label>รหัสผ่าน</label><input id="regPass" type="password" placeholder="อย่างน้อย 6 ตัวอักษร"></div>
+   <div class="field"><label>ยืนยันรหัสผ่าน</label><input id="regConfirm" type="password" placeholder="กรอกรหัสผ่านอีกครั้ง"></div>
+   <div class="field"><label>เกมที่สนใจ</label><select id="regGame"><option>Free Fire</option><option>Mobile Legends</option></select></div>
+   <label><input type="checkbox" id="terms"> ยอมรับเงื่อนไขการใช้งาน</label><br><br>
+   <button class="btn" style="width:100%" onclick="register()">ยืนยันการสมัครสมาชิก</button>
+  </div>
+  <div id="loginFields" class="hidden">
+   <div class="field"><label>Username หรือเบอร์โทรศัพท์</label><input id="loginUser" placeholder="กรอกชื่อผู้ใช้หรือเบอร์โทร"></div>
+   <div class="field"><label>รหัสผ่าน</label><input id="loginPass" type="password" placeholder="รหัสผ่าน"></div>
+   <button class="btn" style="width:100%" onclick="login()">เข้าสู่ระบบ</button>
+   <p class="muted" style="font-size:12px">บัญชี Demo ที่สร้างไว้ในอุปกรณ์นี้เท่านั้น</p>
+  </div>
+  <p class="auth-sub">ChaiCity Shop · Red / Black Gaming Marketplace</p>
+ </div>
+</div>
+<div id="app" class="hidden">
+<header class="top"><div class="head"><div class="logo">♛</div><div class="brand"><b>ChaiCity Shop</b><small>เว็บขายไอดี Free Fire อันดับ 1</small></div><div class="wallet-mini" id="walletMini">₭ 0</div><select id="lang" onchange="setLang(this.value)" style="width:48px;background:#17171c;color:white;border:1px solid #555;border-radius:8px;padding:7px"><option value="th">TH</option><option value="la">LA</option></select><button class="btn outline" onclick="showPage('profile')">บัญชี</button><button class="btn" onclick="openAdmin()">Admin</button></div></header>
+<main class="wrap">
+<section id="home" class="page active">
+ <div class="hero"><h1>ChaiCity Shop</h1><p>ร้านขายไอดี Free Fire คุณภาพ</p><p>สุ่มไอดี & ซื้อขายไอดีเกรดพรีเมียม</p><div style="margin-top:14px"><button class="btn" onclick="showPage('market')">เลือกซื้อไอดี</button> <button class="btn outline" onclick="showPage('topup')">เติมเกมทันที</button></div></div>
+ <h2 class="section-title">วงล้อนำโชค / สุ่มไอดี</h2><div class="card feature"><img src="https://images.unsplash.com/photo-1612287230202-1ff1d85d1bdf?w=700" alt="gaming"><div><h3>สุ่มไอดี Free Fire</h3><p class="muted">ลุ้นรับไอดีเกมตามแพ็กเกจ</p><button class="btn" onclick="toast('ระบบสุ่มไอดี Demo — ยังไม่เปิดขาย')">สุ่มเลย</button></div></div>
+ <h2 class="section-title">หมวดหมู่ไอดี</h2><div class="chips" id="homeChips"></div>
+ <h2 class="section-title">ไอดีแนะนำ</h2><div class="grid" id="homeProducts"></div>
+ <h2 class="section-title">บริการเติมเกม</h2><div class="grid"><div class="card feature" style="display:block"><img style="width:100%;height:100px" src="https://images.unsplash.com/photo-1603481546238-487240415921?w=700"><h3>Free Fire</h3><button class="btn" onclick="selectGame('Free Fire')">เติมเพชร</button></div><div class="card feature" style="display:block"><img style="width:100%;height:100px" src="https://images.unsplash.com/photo-1542751371-adc38448a05e?w=700"><h3>Mobile Legends</h3><button class="btn" onclick="selectGame('Mobile Legends')">เติมเพชร</button></div></div>
+ <div class="footer">ChaiCity Shop · Demo Store</div>
+</section>
+<section id="market" class="page"><h2 class="section-title">ซื้อขายไอดีเกม</h2><input class="search" id="search" placeholder="ค้นหารหัสสินค้า / ชื่อไอดี..." oninput="renderProducts()"><div class="chips" id="marketChips"></div><div class="row" style="margin:8px 0"><select class="search" id="sort" onchange="renderProducts()"><option value="featured">สินค้าแนะนำ</option><option value="low">ราคาต่ำไปสูง</option><option value="high">ราคาสูงไปต่ำ</option></select><select class="search" id="currency" onchange="renderProducts()"><option value="THB">THB ฿</option><option value="LAK">LAK ₭</option></select></div><div class="grid" id="products"></div></section>
+<section id="detail" class="page"></section>
+<section id="topup" class="page">
+ <h2 class="section-title">ເຕີມເພັດ / เติมเพชรเกม</h2>
+ <div class="card" style="overflow:hidden;margin-bottom:12px"><img id="topupBanner" class="topup-banner" src="https://i.ibb.co/rnYj4kK/1797926954568.jpg" alt="Game top-up banner"></div>
+ <div class="chips"><button class="chip active" id="ffTab" onclick="selectGame('Free Fire')">Free Fire</button><button class="chip" id="mlTab" onclick="selectGame('Mobile Legends')">Mobile Legends</button></div>
+ <div class="topup-shell">
+  <h3><span class="stepno">1</span>ຂໍ້ມູນຜູ້ຫຼິ້ນ / ข้อมูลผู้เล่น</h3>
+  <div class="row">
+   <div class="field"><label>ເບີໂທລະສັບ / เบอร์โทรศัพท์</label><input id="topPhone" placeholder="020XXXXXXXX" inputmode="tel"></div>
+   <div class="field"><label>Player ID / ໄອດີຜູ້ຫຼິ້ນ</label><input id="playerId" placeholder="ກອກ Player ID"></div>
+  </div>
+  <div class="field hidden" id="zoneField"><label>Zone ID (Mobile Legends)</label><input id="zoneId" placeholder="ກອກ Zone ID"></div>
+  <p class="topup-note">ກະລຸນາກວດສອບ Player ID ໃຫ້ຖືກຕ້ອງກ່ອນຢືນຢັນ.</p>
+ </div>
+ <div class="topup-shell">
+  <h3><span class="stepno">2</span>ເລືອກແພັກເກດ / เลือกแพ็กเกจ</h3>
+  <p class="topup-note">ລາຄາສະແດງເປັນເງິນກີບລາວ (LAK) / ราคาหน่วยกีบลาว</p>
+  <div class="package-grid" id="packages"></div>
+  <div class="notice" id="topSummary" style="background:#fff;color:#333;border-color:#e8a0ad">ເລືອກແພັກເກດເພື່ອເບິ່ງລາຄາ</div>
+ </div>
+ <div class="topup-shell">
+  <h3><span class="stepno">3</span>ລາຍລະອຽດຊຳລະເງິນ / รายละเอียดชำระเงิน</h3>
+  <button type="button" class="pay-choice" onclick="selectPay(this)">
+   <span class="pay-logo">BCEL<br>ONE</span><span><b>BCEL One</b><br><small>ຊຳລະຜ່ານ BCEL One / จ่ายผ่าน BCEL One</small></span><span style="margin-left:auto;color:#16a34a;font-size:22px">✓</span>
+  </button>
+  <div class="field"><label>ອັບໂຫຼດສະລິບ / แนบสลิป (ถ้ามี)</label><input type="file" id="slip" accept="image/*"></div>
+  <p class="topup-note">⚠️ ກະລຸນາກວດສອບຂໍ້ມູນ ແລະຈຳນວນເງິນກ່ອນຊຳລະ. ລະບົບສະແດງ QR ເພື່ອຊຳລະ ແຕ່ຍັງບໍ່ກວດຢືນຢັນອັດຕະໂນມັດ.</p>
+  <button class="topup-submit" onclick="createTopup()">ຢືນຢັນການເຕີມເງິນ / ยืนยันการเติมเงิน</button>
+ </div>
+</section>
+<section id="cart" class="page"><h2 class="section-title">ตะกร้าสินค้า</h2><div id="cartItems"></div><button class="btn" onclick="checkout()">ยืนยันสั่งซื้อ</button></section>
+<section id="history" class="page"><h2 class="section-title">ประวัติคำสั่งซื้อ</h2><div id="orders"></div></section>
+<section id="contact" class="page"><h2 class="section-title">ติดต่อแอดมิน</h2><div class="card" style="padding:16px"><h3>ChaiCity Shop Support</h3><p class="muted">WhatsApp: +856 20 54 688 877</p><p class="muted" style="font-size:11px">ກົດເພື່ອເປີດ WhatsApp ແລະກົດສົ່ງຂໍ້ຄວາມເອງ</p><button class="btn green" style="width:100%" onclick="contactWA('general')">ติดต่อผ่าน WhatsApp</button><div class="field"><label>หัวข้อ</label><select id="contactTopic"><option>สอบถามสินค้า</option><option>สอบถามการเติมเกม</option><option>แจ้งปัญหาการชำระเงิน</option></select></div><div class="field"><label>รายละเอียด</label><textarea id="contactMsg" rows="3" placeholder="พิมพ์ข้อความที่ต้องการสอบถาม"></textarea></div><button class="btn" onclick="contactWA('form')">ส่งข้อความไป WhatsApp</button></div></section>
+<section id="profile" class="page"><h2 class="section-title">บัญชีของฉัน</h2><div class="card" style="padding:16px" id="profileInfo"></div><button class="btn outline" onclick="logout()">ออกจากระบบ</button></section>
+<section id="admin" class="page"><div id="adminGate" class="card" style="padding:18px"><h3>ยืนยันตัวตนผู้ดูแล</h3><input id="adminEmail" type="email" class="search" placeholder="อีเมล Admin"><input id="adminPassword" type="password" class="search" placeholder="รหัสผ่าน Admin"><button class="btn" style="margin-top:10px" onclick="verifyAdmin()">เข้าสู่ระบบ Admin</button></div><div id="adminPanel" class="hidden"><h2 class="section-title">Admin Dashboard <span class="badge">DEMO</span></h2><div class="notice">โหมดผู้ดูแลตัวอย่าง ไม่มีระบบยืนยันสิทธิ์ Backend ห้ามใช้จัดการร้านค้าจริงจนกว่าจะเชื่อมต่อ Authentication และฐานข้อมูล</div><div class="grid"><div class="card" style="padding:15px">สินค้า <b id="adminCount"></b></div><div class="card" style="padding:15px">ออเดอร์ <b id="adminOrders"></b></div></div><h3>เพิ่มสินค้า</h3><div class="field"><input id="newTitle" placeholder="ชื่อสินค้า"></div><div class="field"><label>เกม</label><select id="newGame" class="search"><option>Free Fire</option><option>Mobile Legends</option></select></div><div class="row"><input id="newPrice" class="search" placeholder="ราคาเงินกีบ LAK" type="number"><input id="newId" class="search" placeholder="รหัสสินค้า"></div><div class="field"><label>อัปโหลดรูปสินค้า</label><input id="newImgFile" type="file" accept="image/*"></div><div class="field"><textarea id="newDesc" rows="3" placeholder="รายละเอียดสินค้า"></textarea></div><div class="field"><label>สถานะ</label><select id="newStatus" class="search"><option value="available">พร้อมขาย</option><option value="sold">ขายแล้ว</option><option value="hidden">ซ่อนสินค้า</option></select></div><button class="btn" id="saveProductBtn" onclick="addProduct()">เพิ่มสินค้า</button><div id="adminProducts"></div><h3>จัดการออเดอร์</h3><div id="adminOrderList"></div><h3>ตั้งค่า WhatsApp</h3><div class="field"><label>เบอร์ WhatsApp (รหัสประเทศ +856 ไม่ต้องใส่ +)</label><input id="waNumber" value="8562054688877"></div><button class="btn" onclick="saveWA()">บันทึกเบอร์</button></div></section>
+</main>
+<nav class="bottom"><button class="nav active" onclick="showPage('home',this)"><span>⌂</span>หน้าแรก</button><button class="nav" onclick="showPage('topup',this)"><span>▣</span>เติมเงิน</button><button class="nav" onclick="showPage('market',this)"><span>⇄</span>ซื้อขายไอดี</button><button class="nav" onclick="showPage('history',this)"><span>◷</span>ประวัติ</button><button class="nav" onclick="showPage('contact',this)"><span>☏</span>ติดต่อแอดมิน</button></nav>
+</div>
+<div id="modal" class="modal hidden" onclick="if(event.target===this)closeModal()"><div class="modalbox" id="modalContent"></div></div><div id="toast" class="toast hidden"></div>
+<script>
+const $=id=>document.getElementById(id);const load=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}};const save=(k,v)=>localStorage.setItem(k,JSON.stringify(v));
+let adminVerified=false;let users=load('cc_users',[]),current=load('cc_current',null),products=load('cc_products',[{id:'FF-LAO-01',title:'ບັນຊີ Free Fire ມີພາມ 2 ແລະສະກິນ Ben 10',price:0,game:'Free Fire',category:'Free Fire',tag:'ຕິດຕໍ່ແອັດມິນ',level:1,desc:'ໄອດີດີ ມີພາມ 2 ມີສະກິນ Ben 10 Event ເລເວວຍັງນ້ອຍ ແຕ່ແຮງຄ໌ຫຼາຍ ເໝາະສຳລັບໄປດັນຕໍ່',img:'',adminOnly:true}]);;if(localStorage.getItem('cc_inventory_reset_v2')!=='1'){localStorage.removeItem('cc_products');products=[{id:'FF-LAO-01',title:'ບັນຊີ Free Fire ມີພາມ 2 ແລະສະກິນ Ben 10',price:0,game:'Free Fire',category:'Free Fire',tag:'ຕິດຕໍ່ແອັດມິນ',level:1,desc:'ໄອດີດີ ມີພາມ 2 ມີສະກິນ Ben 10 Event ເລເວວຍັງນ້ອຍ ແຕ່ແຮງຄ໌ຫຼາຍ ເໝາະສຳລັບໄປດັນຕໍ່',img:'',adminOnly:true}];save('cc_products',products);localStorage.setItem('cc_inventory_reset_v2','1')}let orders=load('cc_orders',[]),cart=load('cc_cart',[]),favorites=load('cc_favs',[]),activeCat='ทั้งหมด',selectedProduct=null,topGame='Free Fire',selectedPackage=null,payment='',lang='th';
+const cats=['ทั้งหมด','ไอดีแนะนำ','Free Fire','Mobile Legends','ไอดี VIP','ไอดีราคาประหยัด','ไอดีสุ่ม','ไอดีเพชรเยอะ'];
+function toast(s){$('toast').textContent=s;$('toast').classList.remove('hidden');setTimeout(()=>$('toast').classList.add('hidden'),2400)}
+function authMode(m){$('registerFields').classList.toggle('hidden',m!=='register');$('loginFields').classList.toggle('hidden',m!=='login');$('tabReg').className='btn '+(m==='register'?'':'dark');$('tabLogin').className='btn '+(m==='login'?'':'dark')}
+async function hashPass(value){
+ const data=new TextEncoder().encode(value);
+ if(globalThis.crypto&&crypto.subtle){
+  const digest=await crypto.subtle.digest('SHA-256',data);
+  return Array.from(new Uint8Array(digest)).map(b=>b.toString(16).padStart(2,'0')).join('');
+ }
+ // Offline-file fallback for Demo only; production must use server-side password hashing.
+ let h=2166136261;
+ for(const b of data){h^=b;h=Math.imul(h,16777619);}
+ return (h>>>0).toString(16);
+}
+async function register(){
+ let u=$('regUser').value.trim(),p=$('regPass').value,ph=$('regPhone').value.trim();
+ if(!u||!ph||p.length<6)return toast('กรอกชื่อผู้ใช้ เบอร์โทร และรหัสผ่านอย่างน้อย 6 ตัว');
+ if(p!==$('regConfirm').value)return toast('รหัสผ่านไม่ตรงกัน');
+ if(!$('terms').checked)return toast('กรุณายอมรับเงื่อนไข');
+ if(users.some(x=>x.user.toLowerCase()===u.toLowerCase()))return toast('ชื่อผู้ใช้นี้ถูกใช้แล้ว');
+ users.push({user:u,phone:ph,passHash:await hashPass(p),game:$('regGame').value});
+ save('cc_users',users);current=u;save('cc_current',current);enterApp();toast('สมัครสมาชิกสำเร็จ');
+}
+async function login(){
+ let u=$('loginUser').value.trim(),p=$('loginPass').value;
+ if(!u||!p)return toast('กรอกชื่อผู้ใช้หรือเบอร์โทร และรหัสผ่าน');
+ let hashed=await hashPass(p);
+ let x=users.find(x=>(x.user===u||x.phone===u)&&x.passHash===hashed);
+ if(!x)return toast('ชื่อผู้ใช้หรือรหัสผ่านไม่ถูกต้อง');
+ current=x.user;save('cc_current',current);enterApp();toast('เข้าสู่ระบบสำเร็จ');
+}
+function enterApp(){ $('auth').classList.add('hidden');$('app').classList.remove('hidden');renderAll()}
+function logout(){current=null;save('cc_current',null);$('app').classList.add('hidden');$('auth').classList.remove('hidden');authMode('login')}
+function goTopup(game){showPage('topup');selectGame(game)}
+function showPage(id,el){document.querySelectorAll('.page').forEach(x=>x.classList.remove('active'));$(id).classList.add('active');document.querySelectorAll('.nav').forEach(x=>x.classList.remove('active'));if(el)el.classList.add('active');else{let map={home:0,topup:1,market:2,history:3,contact:4};document.querySelectorAll('.nav')[map[id]??0].classList.add('active')}if(id==='cart')renderCart();if(id==='history')renderOrders();if(id==='profile')renderProfile();if(id==='admin')renderAdmin();window.scrollTo(0,0)}
+function money(n,c='THB'){return c==='LAK'?'₭ '+Math.round(n*700).toLocaleString():'฿ '+Number(n).toLocaleString()}
+function pm(p){return p.currency==='LAK'?moneyLAK(p.price):money(p.price)}
+function chips(target){$(target).innerHTML=cats.map(c=>`<button class="chip ${activeCat===c?'active':''}" onclick="setCat('${c}')">${c}</button>`).join('')}
+function setCat(c){activeCat=c;chips('homeChips');chips('marketChips');renderProducts()}
+function productCard(p){return `<div class="card product"><span class="pid">${p.id}</span><span class="tag">${p.tag||'NEW'}</span>${p.img?`<img src="${p.img}" onerror="this.style.display='none'">`:`<div style="height:110px;display:grid;place-items:center;color:#ff6b82;background:linear-gradient(135deg,#21151a,#17171c);font-weight:800">${p.game}</div>`}<h3>${p.title}</h3><div class="muted" style="font-size:11px">${p.game} · Lv.${p.level||1}</div>${p.adminOnly?`<div class="notice" style="font-size:12px">${p.desc}</div><button class="btn green" onclick="contactWA('product','${p.id}')">ຕິດຕໍ່ແອັດມິນ / ติดต่อแอดมิน</button>`:`<div class="price">${p.currency==='LAK'?moneyLAK(p.price):money(p.price,$('currency')?.value||'THB')}</div><button class="btn" onclick="openProduct('${p.id}')">▣ ดูรายละเอียด</button>`}<button class="link" onclick="toggleFav('${p.id}')">${favorites.includes(p.id)?'♥':'♡'} รายการโปรด</button></div>`}
+function renderProducts(){let q=($('search')?.value||'').toLowerCase(),arr=products.filter(p=>(activeCat==='ทั้งหมด'||activeCat==='ไอดีแนะนำ'&&p.category==='แนะนำ'||activeCat==='ไอดี VIP'&&p.category==='VIP'||activeCat==='ไอดีราคาประหยัด'&&p.category==='ราคาประหยัด'||p.game===activeCat)&&(`${p.title} ${p.id}`.toLowerCase().includes(q)));let s=$('sort')?.value;if(s==='low')arr.sort((a,b)=>a.price-b.price);if(s==='high')arr.sort((a,b)=>b.price-a.price);$('products').innerHTML=arr.map(productCard).join('')||'<div class="notice">ไม่พบสินค้า</div>';$('homeProducts').innerHTML=products.slice(0,4).map(productCard).join('')}
+function openProduct(id){selectedProduct=products.find(p=>p.id===id);if(!selectedProduct)return;let p=selectedProduct;if(p.adminOnly){$('detail').innerHTML=`<button class="link" onclick="showPage('market')">← ย้อนกลับ</button><div class="card" style="padding:16px"><div style="height:150px;display:grid;place-items:center;color:#ff6b82;font-size:22px;font-weight:900">Free Fire · ChaiCity</div><h2>${p.title}</h2><div class="notice">${p.desc}</div><div class="notice">ສິນຄ້ານີ້ບໍ່ສາມາດຊື້ຜ່ານເວັບໄດ້ ກະລຸນາຕິດຕໍ່ແອັດມິນໂດຍກົງ</div><button class="btn green" style="width:100%" onclick="contactWA('product','${p.id}')">ติดต่อแอดมินผ่าน WhatsApp</button></div>`;showPage('detail');return}$('detail').innerHTML=`<button class="link" onclick="showPage('market')">← ย้อนกลับ</button><div class="card" style="padding:12px"><img class="detail-img" src="${p.img}"><div class="thumbs"><img class="sel" src="${p.img}"></div><h2>${p.title}</h2><div class="price-big">${pm(p)}</div><p class="muted">${p.id} · ${p.game} · เลเวล ${p.level||'-'}</p><div class="notice">${p.desc}<br>ข้อมูลสินค้า Demo กรุณาตรวจสอบกับร้านก่อนชำระเงิน</div><button class="btn" style="width:100%" onclick="addCart('${p.id}')">เพิ่มลงตะกร้า / สั่งซื้อ</button><button class="btn green" style="width:100%;margin-top:9px" onclick="contactWA('product','${p.id}')">ติดต่อแอดมินผ่าน WhatsApp</button><button class="btn dark" style="width:100%;margin-top:9px" onclick="shareProduct('${p.id}')">แชร์สินค้า</button></div>`;showPage('detail')}
+function toggleFav(id){favorites.includes(id)?favorites=favorites.filter(x=>x!==id):favorites.push(id);save('cc_favs',favorites);renderProducts();toast('อัปเดตรายการโปรดแล้ว')}
+function addCart(id){if(!cart.includes(id))cart.push(id);save('cc_cart',cart);toast('เพิ่มสินค้าในตะกร้าแล้ว');showPage('cart')}
+function renderCart(){$('cartItems').innerHTML=cart.map(id=>{let p=products.find(x=>x.id===id);return p?`<div class="listrow"><span>${p.title}<br><b class="red-text">${pm(p)}</b></span><button class="btn dark" onclick="removeCart('${id}')">ลบ</button></div>`:''}).join('')||'<div class="notice">ยังไม่มีสินค้าในตะกร้า</div>'}
+function removeCart(id){cart=cart.filter(x=>x!==id);save('cc_cart',cart);renderCart()}
+function checkout(){if(!cart.length)return toast('ตะกร้าว่าง');let total=cart.reduce((s,id)=>s+(products.find(p=>p.id===id)?.price||0),0);let o={id:'CC'+Date.now().toString().slice(-8),user:current,type:'สินค้าไอดี',items:cart.map(id=>products.find(p=>p.id===id)?.title),total,currency:cart.every(id=>products.find(p=>p.id===id)?.currency==='LAK')?'LAK':undefined,status:'Pending',date:new Date().toLocaleString()};orders.unshift(o);save('cc_orders',orders);cart=[];save('cc_cart',cart);toast('สร้างออเดอร์แล้ว');showPage('history')}
+const FF_PACKAGES=[
+ ['33 Diamonds',12048],['68 Diamonds',19095],['172 Diamonds',40235],
+ ['310 Diamonds',68424],['517 Diamonds',110705],['690 Diamonds',145940],
+ ['1052 Diamonds',216410],['1801 Diamonds',357350],['3697 Diamonds',519800],
+ ['ລາຍອາທິດ / รายอาทิตย์',12048],['ລາຍເດືອນ / รายเดือน',216410],
+ ['BP Card',68424],['ເຕີມເລເວວ 6 / Level 6',9698],
+ ['ເຕີມເລເວວ 10 / Level 10',16745],['ເຕີມເລເວວ 30 / Level 30',21443],
+ ['ໄອດີສ້າງໃໝ່ 100💎',12048]
+];
+const ML_PACKAGES=[
+ ['6 Diamonds',7000],['16 Diamonds',17500],['33 Diamonds',31500],
+ ['53 Diamonds',49000],['67 Diamonds',59500],['201 Diamonds',168000],
+ ['337 Diamonds',273000],['551 Diamonds',434000],['689 Diamonds',546000],
+ ['1063 Diamonds',805000],['1429 Diamonds',1050000],['Twilight Pass',273000]
+];
+function moneyLAK(n){return '₭ '+Number(n||0).toLocaleString('en-US')}
+function selectGame(g){
+ topGame=g;payment='BCEL One';selectedPackage=null;
+ if($('topupBanner'))$('topupBanner').src=g==='Free Fire'?'https://i.ibb.co/rnYj4kK/1797926954568.jpg':'https://i.ibb.co/1GfC72HY/1797926956458.jpg';
+ $('ffTab').classList.toggle('active',g==='Free Fire');$('mlTab').classList.toggle('active',g==='Mobile Legends');
+ $('zoneField').classList.toggle('hidden',g!=='Mobile Legends');
+ const pk=g==='Free Fire'?FF_PACKAGES:ML_PACKAGES;
+ $('packages').innerHTML=pk.map((x,i)=>`<button class="package" onclick="choosePackage(this,'${x[0].replace(/'/g,"\\'")}',${x[1]})"><span class="diamond-icon">${x[0].includes('Card')?'🎟️':x[0].includes('Pass')?'🎫':'💎'}</span>${x[0]}<b>${moneyLAK(x[1])}</b><small>ລາຄາເປັນກີບ</small><span class="kip-price">${moneyLAK(x[1])}</span></button>`).join('');
+ $('topSummary').textContent='ເລືອກແພັກເກດເພື່ອເບິ່ງລາຄາ';
+}
+function choosePackage(el,n,p){
+ document.querySelectorAll('#packages .package').forEach(x=>x.classList.remove('selected'));
+ el.classList.add('selected');selectedPackage={name:n,price:p};
+ $('topSummary').innerHTML=`${topGame} · ${n}<br><b class="red-text">ລວມທັງໝົດ: ${moneyLAK(p)}</b>`;
+}
+function selectPay(el){payment='BCEL One';document.querySelectorAll('#topup .pay-choice').forEach(x=>x.style.borderColor='#22a06b');el.style.borderColor='#22a06b'}
+function createTopup(){
+ if(!$('topPhone').value.trim()||!$('playerId').value.trim()||(topGame==='Mobile Legends'&&!$('zoneId').value.trim())||!selectedPackage||!payment)return toast('ກະລຸນາກອກຂໍ້ມູນ ແລະເລືອກແພັກເກດ');
+ let o={id:'CC'+Date.now().toString().slice(-8),user:current,type:'เติมเกม '+topGame,game:topGame,player:$('playerId').value.trim(),zone:$('zoneId')?.value.trim()||'',phone:$('topPhone').value.trim(),package:selectedPackage.name,total:selectedPackage.price,currency:'LAK',payment:'BCEL One',status:'Pending',date:new Date().toLocaleString()};
+ orders.unshift(o);save('cc_orders',orders);showPage('history');showPaymentQR(o);
+}
+function showPaymentQR(o){
+ let left=900;let qr='https://i.ibb.co/Z1d2szS6/payment-qr.webp';
+ $('modalContent').innerHTML=`<h3>ຊຳລະຜ່ານ BCEL One</h3><p>Order: ${o.id}</p><p class="red-text">ຍອດຊຳລະ ${moneyLAK(o.total)}</p><img src="${qr}" style="width:100%;max-width:320px;display:block;margin:10px auto;border-radius:12px" alt="BCEL One payment QR"><p class="notice">ກະລຸນາຊຳລະພາຍໃນ 15 ນາທີ / กรุณาชำระภายใน 15 นาที</p><h2 id="qrTimer" style="text-align:center;color:#ff526d">15:00</h2><button class="btn green" style="width:100%;margin:8px 0" onclick="closeModal();contactWA('order','${o.id}')">ແຈ້ງອໍເດີຜ່ານ WhatsApp</button><button class="btn outline" style="width:100%" onclick="closeModal()">ປິດ</button>`;
+ $('modal').classList.remove('hidden');
+ let timer=setInterval(()=>{left--;let el=$('qrTimer');if(!el){clearInterval(timer);return}el.textContent=Math.floor(left/60)+':'+String(left%60).padStart(2,'0');if(left<=0){clearInterval(timer);closeModal();toast('QR หมดเวลาแล้ว กรุณาสร้างรายการใหม่')}},1000);
+}
+function closeModal(){$('modal').classList.add('hidden');$('modalContent').innerHTML=''}
+function renderOrders(){let mine=orders.filter(o=>o.user===current);$('orders').innerHTML=mine.map(o=>`<div class="card" style="padding:13px;margin:10px 0"><b>${o.id}</b><span class="badge">${o.status}</span><p>${o.type} · ${o.items?.join(', ')||o.package||''}</p><b class="red-text">${o.currency==='LAK'?moneyLAK(o.total):money(o.total)}</b><p class="muted" style="font-size:11px">${o.date}</p><button class="btn green" onclick="contactWA('order','${o.id}')">สอบถามออเดอร์</button></div>`).join('')||'<div class="notice">ยังไม่มีประวัติคำสั่งซื้อ</div>'}
+function renderProfile(){let u=users.find(x=>x.user===current);$('profileInfo').innerHTML=`<h3>${current}</h3><div class="wallet-mini" style="display:inline-block;font-size:14px">ยอดเงินในบัญชี: ₭ ${Number(load('cc_balance_'+current,0)).toLocaleString()}</div><p>เบอร์โทร: ${u?.phone||'-'}</p><p>เกมที่สนใจ: ${u?.game||'-'}</p><p class="muted">บัญชี Demo ในอุปกรณ์นี้</p>`}
+function renderAdmin(){ $('adminGate')?.classList.toggle('hidden',adminVerified);$('adminPanel')?.classList.toggle('hidden',!adminVerified);if(!adminVerified)return;$('adminCount').textContent=products.length;$('adminOrders').textContent=orders.length;$('adminOrderList').innerHTML=orders.map(o=>`<div class="listrow"><span>${o.id}<br>${o.type} · ${o.status}</span><select onchange="changeStatus('${o.id}',this.value)" class="search" style="max-width:140px"><option ${o.status==='Pending'?'selected':''}>Pending</option><option>Paid</option><option>Processing</option><option>Completed</option><option>Cancelled</option><option>Rejected</option></select></div>`).join('')||'<p class="muted">ยังไม่มีออเดอร์</p>';$('waNumber').value=load('cc_wa','8562054688877')}
+function changeStatus(id,s){let o=orders.find(x=>x.id===id);if(o)o.status=s;save('cc_orders',orders);toast('อัปเดตสถานะแล้ว')}
+async function addProduct(){toast('ยังไม่ได้ตั้งค่า Supabase')}
+function openAdmin(){adminVerified=false;showPage('admin');renderAdmin()}function verifyAdmin(){toast('ยังไม่ได้ตั้งค่า Supabase')}
+function saveWA(){let n=$('waNumber').value.replace(/\D/g,'');if(!n)return toast('กรอกเบอร์ให้ถูกต้อง');save('cc_wa',n);toast('บันทึกเบอร์แล้ว')}
+function contactWA(type,ref){if(!localStorage.getItem('cc_wa_v2')){localStorage.removeItem('cc_wa');localStorage.setItem('cc_wa_v2','1')}let n=load('cc_wa','8562054688877'),u=users.find(x=>x.user===current),msg='สวัสดีครับ แอดมิน ChaiCity Shop\\nชื่อผู้ใช้: '+(current||'-');if(type==='product'){let p=products.find(x=>x.id===ref);msg+=`\\nต้องการสอบถามสินค้า\\nรหัสสินค้า: ${p?.id}\\nชื่อสินค้า: ${p?.title}\\nราคา: ${pm(p||{price:0})}`}else if(type==='order'){let o=orders.find(x=>x.id===ref);msg+=`\\nแจ้งชำระเงิน/สอบถามออเดอร์\\nOrder ID: ${o?.id}\\nเกม: ${o?.game||o?.type}\\nชื่อสมาชิก: ${current||'-'}\\nPlayer ID: ${o?.player||'-'}\\nZone ID: ${o?.zone||'-'}\\nแพ็กเกจ: ${o?.package||'-'}\\nยอดเงิน: ${moneyLAK(o?.total||0)}\\nช่องทาง: BCEL One\\nสถานะ: ${o?.status}`}else if(type==='form'){msg+=`\\nหัวข้อ: ${$('contactTopic').value}\\nรายละเอียด: ${$('contactMsg').value}`}else msg+='\\nต้องการสอบถามข้อมูลเพิ่มเติมครับ';let encoded=encodeURIComponent(msg);let wa='https://wa.me/'+n+'?text='+encoded;
+ // Android Chrome: try WhatsApp Messenger package first; if unavailable, use universal wa.me fallback.
+ let intent='intent://send?phone='+n+'&text='+encoded+'#Intent;scheme=whatsapp;package=com.whatsapp;S.browser_fallback_url='+encodeURIComponent(wa)+';end';
+ if(/Android/i.test(navigator.userAgent)){location.href=intent;setTimeout(()=>{if(document.visibilityState==='visible')location.href=wa},900)}else location.href=wa}
+function shareProduct(id){let url=location.href.split('#')[0]+'#'+id;if(navigator.share)navigator.share({title:'ChaiCity Shop',text:'ดูสินค้า '+id,url}).catch(()=>{});else if(navigator.clipboard)navigator.clipboard.writeText(url).then(()=>toast('คัดลอกลิงก์แล้ว'));else toast(url)}
+function setLang(v){lang=v;document.documentElement.lang=v;const map=v==='la'?{'หน้าแรก':'ໜ້າຫຼັກ','เติมเงิน':'ເຕີມເງິນ','ซื้อขายไอดี':'ຊື້ຂາຍໄອດີ','ประวัติ':'ປະຫວັດ','ติดต่อแอดมิน':'ຕິດຕໍ່ແອັດມິນ','ซื้อขายไอดีเกม':'ຊື້ຂາຍໄອດີເກມ','เติมเกมออนไลน์':'ເຕີມເກມອອນລາຍ','เลือกซื้อไอดี':'ເລືອກຊື້ໄອດີ','เติมเกมทันที':'ເຕີມເກມທັນທີ'}:{};document.querySelectorAll('.nav').forEach(b=>{let t=b.textContent.trim();for(let [th,la] of Object.entries(map))if(t.includes(th))b.innerHTML=b.innerHTML.replace(th,la)});document.querySelectorAll('.section-title').forEach(e=>{let t=e.textContent.trim();if(map[t])e.textContent=map[t]});toast(v==='la'?'ປ່ຽນພາສາແລ້ວ':'เปลี่ยนภาษาแล้ว')}
+function renderAll(){if($('walletMini'))$('walletMini').textContent='₭ '+Number(load('cc_balance_'+current,0)).toLocaleString();chips('homeChips');chips('marketChips');renderProducts();selectGame('Free Fire');renderOrders();renderProfile()}
+if(current&&users.some(x=>x.user===current))enterApp();else authMode('register');
+</script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
+<script src="config.js"></script>
+<script src="cloud.js"></script></body></html>
